@@ -1,0 +1,6 @@
+@BudgetBuddy.Api_HostAddress = http://localhost:5244
+
+GET {{BudgetBuddy.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
