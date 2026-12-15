@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\BudgetBuddy.Application\BudgetBuddy.Application.csproj" />
+  </ItemGroup>
+</Project>
